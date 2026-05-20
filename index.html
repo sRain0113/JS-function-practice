@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    <p id="circumfrence"></p>
+    <p id="area"></p>
+
+    <script>
+        let radius = 3;
+        const pi = 3.14;
+        function calcCircumfrence() {
+            return radius * 2 * pi;
+        }
+        function calcArea() {
+            return radius * radius * pi;
+        }
+
+        document.getElementById("circumfrence").innerHTML = calcCircumfrence();
+        document.getElementById("area").innerHTML = calcArea();
+    </script>
+
+
+</body>
+</html>
